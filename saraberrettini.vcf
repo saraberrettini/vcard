@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 26.6//EN
+N:Berrettini;Sara;;;
+FN:Sara Berrettini
+ORG:African Explorer & World Explorer;
+TITLE:Sales & Marketing Department
+EMAIL;type=INTERNET;type=pref:sara.berrettini@worldexplorer.it
+TEL;type=WORK;type=VOICE;type=pref:0232060123
+item1.URL;type=pref:https://www.worldexplorer.it/
+item1.X-ABLabel:_$!<HomePage>!$_
+END:VCARD
